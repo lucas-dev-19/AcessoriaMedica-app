@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606549744005",
+    "project_id": "app-SuaMarca",
+    "storage_bucket": "app-SuaMarca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606549744005:android:99ba52d97a176c7b7f4cec",
+        "android_client_info": {
+          "package_name": "com.example.SuaMarca_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtCuadtz2zaxrOxM3RRHq5s601mbSykYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
